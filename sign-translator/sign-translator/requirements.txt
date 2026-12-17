@@ -1,0 +1,11 @@
+# Core (required)
+opencv-python>=4.8
+mediapipe>=0.10.14
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+
+# Optional extras (the app works without them):
+#   pip install matplotlib   # saves the confusion matrix as a PNG
+#   pip install pyttsx3      # text-to-speech (Linux also: sudo apt install espeak-ng)
+#   pip install anthropic    # cloud English polisher (set ANTHROPIC_API_KEY)
